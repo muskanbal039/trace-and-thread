@@ -1,0 +1,104 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+body { color: #333; line-height: 1.6; background: #fff; }
+
+header {
+    background: linear-gradient(135deg, #f8b400, #ffda77);
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.3em;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #555;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #f8b400;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.services, .gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.service, .gallery-item {
+    background: #f4f4f4;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service:hover, .gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.15);
+}
+
+.gallery-item img, .slides img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.contact-info p {
+    margin: 12px 0;
+    font-size: 1.1em;
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    padding: 25px;
+    text-align: center;
+}
+
+footer a { color: #f8b400; text-decoration: none; }
+
+/* Slideshow */
+.slideshow-container { position: relative; max-width: 800px; margin: auto; }
+.slides { display: none; border-radius: 10px; }
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    background: rgba(0,0,0,0.5);
+}
+.next { right: 0; border-radius: 3px 0 0 3px; }
+.prev:hover, .next:hover { background-color: rgba(0,0,0,0.8); }
